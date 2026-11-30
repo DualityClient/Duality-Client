@@ -1,5 +1,5 @@
 <div align="center">
-<img src="Images/Banner.png" width="65%" height="100%" alt="DUALITY">
+<img src="Images/Banner.png" width="120%" height="100%" alt="DUALITY">
 
 # THE BALANCE OF BOTH
 The Duality Client is a bootstrapper for Roblox. Similar to [Fishtrap](https://fishstrap.app/) and [Corestrap/Bloxstrap](https://corestrap.app/). It supports both Studio and the Roblox normal Player.
