@@ -11,4 +11,4 @@ Automatic updater
 
 # DISCLAIMER
 Duality is currently in active development and will not be released until 2027 or later.
-It is maintained and developed by @nickkgreeec-08
+It is maintained and developed by (@nickkgreeec-08)[https://github.com/nickkgreeec-08]
