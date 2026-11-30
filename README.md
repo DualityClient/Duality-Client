@@ -1,5 +1,5 @@
 # Duality Client
-The Duality Client is a bootstrapper for Roblox. Similar to (Fishtrap)[https://fishstrap.app/] and (Corestrap/Bloxstrap)[https://corestrap.app/]. It supports both Studio and the Roblox normal Player.
+The Duality Client is a bootstrapper for Roblox. Similar to [Fishtrap](https://fishstrap.app/) and [Corestrap/Bloxstrap](https://corestrap.app/). It supports both Studio and the Roblox normal Player.
 
 # Features
 * Lag prevention
